@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NieuwsKansen — zet het nieuws om in aandacht, leads en omzet</title>
+    <meta name="description" content="Een snelle landingspagina voor een nieuws-gedreven contentconcept: dagelijkse Nederlandse nieuwssamenvattingen, nieuwsbriefinschrijvingen en sponsorkansen." />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <div class="pill">Nieuwssite-concept • snel te lanceren • leadgen + sponsoring</div>
+        <h1>Zet het nieuws van vandaag om in aandacht, e-mails en omzet.</h1>
+        <p class="lede">
+          NieuwsKansen is een simpele, scherpe Nederlandse nieuwslandingspagina: korte samenvattingen,
+          heldere context, dagelijkse e-mailbriefing en ruimte voor sponsorblokken, affiliate-links en premium inzichten.
+        </p>
+        <div class="cta-row">
+          <a class="button primary" href="#waitlist">Start de wachtlijst</a>
+          <a class="button secondary" href="#concept">Bekijk het concept</a>
+        </div>
+        <div class="stats">
+          <div><strong>1 dag</strong><span>MVP te lanceren</span></div>
+          <div><strong>3 modellen</strong><span>Ads, sponsoring, affiliates</span></div>
+          <div><strong>NL-first</strong><span>Voor Nederlandse actualiteit</span></div>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="concept">
+        <div class="container grid two">
+          <div>
+            <h2>Waarom dit nu werkt</h2>
+            <p>
+              Het nieuws beweegt snel, maar de meeste mensen willen geen overload. Ze willen: <strong>wat speelt er, waarom maakt het uit, en wat moet ik volgen?</strong>
+              Deze site draait dat om in een simpele dagelijkse gewoonte.
+            </p>
+            <ul class="checklist">
+              <li>Korte samenvattingen van de grootste Nederlandse en internationale koppen</li>
+              <li>Dagelijkse briefing per mail of Telegram</li>
+              <li>Ruimte voor sponsoring door tools, verzekeraars, financiële diensten of media-partners</li>
+              <li>Doorkliks naar verdiepende gidsen en commerciële partnerpagina’s</li>
+            </ul>
+          </div>
+          <div class="card spotlight">
+            <h3>Voorbeeld positionering</h3>
+            <p class="quote">
+              “Het nieuws in 2 minuten. Zonder ruis. Met context die geld waard is.”
+            </p>
+            <p>
+              Denk aan een combinatie van NOS-snelheid, nieuwsbriefdiscipline en een lichte, verkoopbare funnel.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt">
+        <div class="container">
+          <h2>Vandaag in focus</h2>
+          <div class="cards three">
+            <article class="card">
+              <span class="label">Geopolitiek</span>
+              <h3>Midden-Oosten escaleert verder</h3>
+              <p>Snelle uitleg, tijdlijn, marktimpact en een premium update met gevolgen voor energieprijzen en sentiment.</p>
+            </article>
+            <article class="card">
+              <span class="label">Volksgezondheid</span>
+              <h3>Meningokokken-uitbraak krijgt aandacht</h3>
+              <p>Kans voor betrouwbare uitlegcontent, vaccin-informatie, zorgpartners en nieuwsbriefretentie.</p>
+            </article>
+            <article class="card">
+              <span class="label">Nederland</span>
+              <h3>Drenthe en schade-aanpak na aardbeving Eleveld</h3>
+              <p>Lokale explainers, verzekeringsgidsen, woning-checklists en regio-specifieke leadmagneten.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container grid two">
+          <div class="card">
+            <h2>Monetisatie</h2>
+            <ul class="revenue-list">
+              <li><strong>Sponsoring:</strong> dagelijkse briefing gesponsord door een merk</li>
+              <li><strong>Affiliate:</strong> boeken, tools, financiële apps, cursussen of verzekeringsvergelijkers</li>
+              <li><strong>Premium:</strong> betaalde ochtendbriefing met extra context en signaalanalyse</li>
+              <li><strong>Leadgen:</strong> lokale gidsen rond wonen, zorg, veiligheid en geld</li>
+            </ul>
+          </div>
+          <div class="card">
+            <h2>Snelheid van uitvoering</h2>
+            <ol class="steps">
+              <li>Nieuwsformat kiezen</li>
+              <li>Dagelijkse template vastzetten</li>
+              <li>SEO-pagina’s rond terugkerende thema’s publiceren</li>
+              <li>Nieuwsbrief + sponsorpropositie toevoegen</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <section class="section alt" id="waitlist">
+        <div class="container grid two">
+          <div>
+            <h2>Test direct of hier vraag naar is</h2>
+            <p>
+              Gebruik deze pagina als snelle MVP: vang e-mails, test copy, en meet of het concept tractie pakt voordat je groter bouwt.
+            </p>
+          </div>
+          <form class="card form" onsubmit="handleSubmit(event)">
+            <label>
+              Naam
+              <input type="text" name="name" placeholder="Jouw naam" required />
+            </label>
+            <label>
+              E-mail
+              <input type="email" name="email" placeholder="jij@voorbeeld.nl" required />
+            </label>
+            <label>
+              Waar heb je interesse in?
+              <select name="interest">
+                <option>Dagelijkse briefing</option>
+                <option>Premium analyse</option>
+                <option>Sponsoring</option>
+                <option>Affiliate samenwerking</option>
+              </select>
+            </label>
+            <button class="button primary" type="submit">Ik wil op de lijst</button>
+            <p id="form-status" class="form-status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-row">
+        <span>NieuwsKansen</span>
+        <span>Snel MVP-concept voor nieuws, briefing en omzet</span>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
