@@ -17,12 +17,11 @@ git commit -m "Initial commit"
 gh repo create nieuwskansen --public --source=. --remote=origin --push
 ```
 
-### Vercel
+### Cloudflare Pages
 
 ```bash
-npm i -g vercel
-vercel
-vercel --prod
+npx wrangler whoami
+npx wrangler pages deploy . --project-name nieuwskansen
 ```
 
 ## Volgende verbeteringen
